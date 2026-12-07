@@ -5510,7 +5510,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="cross-spawn"></a>
-### cross-spawn v7.0.6
+### cross-spawn v7.1.2
 #### 
 
 ##### Paths
