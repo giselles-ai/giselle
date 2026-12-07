@@ -11054,7 +11054,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="terser"></a>
-### terser v5.46.0
+### terser v5.51.4
 #### 
 
 ##### Paths
