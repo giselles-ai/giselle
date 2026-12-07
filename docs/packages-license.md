@@ -6698,7 +6698,7 @@ CC-BY-4.0 permitted
 
 
 <a name="glob"></a>
-### glob v14.0.5
+### glob v14.0.7
 #### 
 
 ##### Paths
