@@ -6434,7 +6434,7 @@ CC-BY-4.0 permitted
 
 
 <a name="fast-xml-builder"></a>
-### fast-xml-builder v1.3.1
+### fast-xml-builder v1.3.2
 #### 
 
 ##### Paths
@@ -6445,7 +6445,7 @@ CC-BY-4.0 permitted
 
 
 <a name="fast-xml-parser"></a>
-### fast-xml-parser v5.12.0
+### fast-xml-parser v5.12.1
 #### 
 
 ##### Paths
