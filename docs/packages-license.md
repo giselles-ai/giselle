@@ -8612,7 +8612,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="minimatch"></a>
-### minimatch v11.0.8
+### minimatch v11.0.10
 #### 
 
 ##### Paths
