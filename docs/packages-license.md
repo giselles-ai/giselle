@@ -2,12 +2,12 @@
 
 
 ## Summary
-* 847 MIT
+* 846 MIT
 * 166 Apache 2.0
-* 40 ISC
+* 39 ISC
 * 15 Simplified BSD
 * 13 New BSD
-* 10 BlueOak-1.0.0
+* 8 BlueOak-1.0.0
 * 3 MIT OR Apache-2.0
 * 3 Mozilla Public License 2.0
 * 2 LGPL-3.0-or-later
@@ -1080,17 +1080,6 @@ LGPL-3.0-or-later permitted
 * /home/runner/work/giselle/giselle
 
 BlueOak-1.0.0 permitted
-
-
-
-<a name="@isaacs/fs-minipass"></a>
-### @isaacs/fs-minipass v4.0.1
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://en.wikipedia.org/wiki/ISC_license">ISC</a> permitted
 
 
 
@@ -5234,17 +5223,6 @@ CC-BY-4.0 permitted
 
 
 
-<a name="chownr"></a>
-### chownr v3.0.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-BlueOak-1.0.0 permitted
-
-
-
 <a name="chrome-trace-event"></a>
 ### chrome-trace-event v1.0.4
 #### 
@@ -8666,17 +8644,6 @@ BlueOak-1.0.0 permitted
 
 
 
-<a name="minizlib"></a>
-### minizlib v3.1.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="mlly"></a>
 ### mlly v1.8.0
 #### 
@@ -11043,7 +11010,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="tar"></a>
-### tar v7.5.21
+### tar v8.1.3
 #### 
 
 ##### Paths
@@ -12154,17 +12121,6 @@ BlueOak-1.0.0 permitted
 * /home/runner/work/giselle/giselle
 
 <a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="yallist"></a>
-### yallist v5.0.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-BlueOak-1.0.0 permitted
 
 
 
