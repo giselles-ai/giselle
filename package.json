@@ -42,6 +42,7 @@
 	},
 	"pnpm": {
 		"overrides": {
+			"cross-spawn@>=7.0.4 <7.1.2": "7.1.2",
 			"@ai-sdk/provider-utils@>=3.0.0 <3.0.28": "3.0.28",
 			"zod@>=4.0.0 <4.6.7": "4.6.7",
 			"@giselles-ai/browser-tool>@modelcontextprotocol/sdk": "1.32.2",
