@@ -52,7 +52,7 @@
 			"@react-email/components>@react-email/render": "2.3.1",
 			"@babel/helpers": "7.26.10",
 			"@babel/runtime": "7.26.10",
-			"vite": "7.3.7",
+			"vite": "7.3.8",
 			"terser@>=5.0.0 <5.51.4": "5.51.4",
 			"jws": "4.0.1",
 			"glob@>=10.0.0 <14.0.7": "14.0.7",

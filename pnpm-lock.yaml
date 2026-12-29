@@ -273,7 +273,7 @@ overrides:
   '@react-email/components>@react-email/render': 2.3.1
   '@babel/helpers': 7.26.10
   '@babel/runtime': 7.26.10
-  vite: 7.3.7
+  vite: 7.3.8
   terser@>=5.0.0 <5.51.4: 5.51.4
   jws: 4.0.1
   glob@>=10.0.0 <14.0.7: 14.0.7
@@ -625,10 +625,10 @@ importers:
         version: 5.7.3
       vite-tsconfig-paths:
         specifier: 6.1.0
-        version: 6.1.0(typescript@5.7.3)(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 6.1.0(typescript@5.7.3)(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       webpack:
         specifier: 5.104.1
         version: 5.104.1
@@ -832,7 +832,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/action-registry:
     dependencies:
@@ -864,7 +864,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/document-preprocessor:
     dependencies:
@@ -892,7 +892,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/giselle:
     dependencies:
@@ -986,7 +986,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/github-tool:
     dependencies:
@@ -1038,7 +1038,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/http:
     dependencies:
@@ -1104,7 +1104,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/language-model-registry:
     dependencies:
@@ -1120,7 +1120,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/logger:
     dependencies:
@@ -1173,7 +1173,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       zustand:
         specifier: 'catalog:'
         version: 5.0.8(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
@@ -1207,7 +1207,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/protocol:
     dependencies:
@@ -1250,7 +1250,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/pseudo-tiktoken:
     dependencies:
@@ -1278,7 +1278,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))
 
   packages/rag:
     dependencies:
@@ -1327,7 +1327,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/react:
     dependencies:
@@ -1367,7 +1367,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       zustand:
         specifier: 'catalog:'
         version: 5.0.8(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
@@ -1389,7 +1389,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/storage:
     dependencies:
@@ -1405,7 +1405,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/stream:
     dependencies:
@@ -1510,7 +1510,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/text-editor-utils:
     dependencies:
@@ -1553,7 +1553,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/trigger-registry:
     dependencies:
@@ -1632,7 +1632,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   packages/workspace-utils:
     dependencies:
@@ -1651,7 +1651,7 @@ importers:
         version: 8.5.1(jiti@2.6.1)(postcss@8.5.23)(tsx@4.21.0)(typescript@5.7.3)
       vitest:
         specifier: 'catalog:'
-        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+        version: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
 
   tools/strip-workspace:
     devDependencies:
@@ -4657,7 +4657,7 @@ packages:
     resolution: {integrity: sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA==}
     peerDependencies:
       msw: ^2.4.9
-      vite: 7.3.7
+      vite: 7.3.8
     peerDependenciesMeta:
       msw:
         optional: true
@@ -7776,10 +7776,10 @@ packages:
   vite-tsconfig-paths@6.1.0:
     resolution: {integrity: sha512-kpd3sY9glHIDaq4V/Tlc1Y8WaKtutoc3B525GHxEVKWX42FKfQsXvjFOemu1I8VIN8pNbrMLWVTbW79JaRUxKg==}
     peerDependencies:
-      vite: 7.3.7
+      vite: 7.3.8
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -7834,7 +7834,7 @@ packages:
       '@vitest/ui': 4.1.12
       happy-dom: '*'
       jsdom: '*'
-      vite: 7.3.7
+      vite: 7.3.8
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -11371,29 +11371,29 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))':
+  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)
 
-  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))':
+  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
 
-  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))':
+  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -15040,17 +15040,17 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.2
 
-  vite-tsconfig-paths@6.1.0(typescript@5.7.3)(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
+  vite-tsconfig-paths@6.1.0(typescript@5.7.3)(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
     dependencies:
       debug: 4.4.1
       globrex: 0.1.2
       tsconfck: 3.1.4(typescript@5.7.3)
-      vite: 7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6):
+  vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6):
     dependencies:
       esbuild: 0.28.1
       fdir: 6.5.0(picomatch@4.0.4)
@@ -15066,7 +15066,7 @@ snapshots:
       terser: 5.51.4
       tsx: 4.20.6
 
-  vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0):
+  vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0):
     dependencies:
       esbuild: 0.28.1
       fdir: 6.5.0(picomatch@4.0.4)
@@ -15082,7 +15082,7 @@ snapshots:
       terser: 5.51.4
       tsx: 4.21.0
 
-  vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0):
+  vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0):
     dependencies:
       esbuild: 0.28.1
       fdir: 6.5.0(picomatch@4.0.4)
@@ -15098,10 +15098,10 @@ snapshots:
       terser: 5.51.4
       tsx: 4.21.0
 
-  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)):
+  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))
+      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -15118,7 +15118,7 @@ snapshots:
       tinyexec: 1.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.1.0
-      vite: 7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.20.6)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
@@ -15128,10 +15128,10 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
+  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.10.4)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -15148,7 +15148,7 @@ snapshots:
       tinyexec: 1.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.1.0
-      vite: 7.3.7(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
@@ -15158,10 +15158,10 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
+  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@25.3.0)(happy-dom@21.0.4(bufferutil@4.0.9)(utf-8-validate@6.0.5))(jsdom@26.1.0(bufferutil@4.0.9)(utf-8-validate@6.0.5))(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
+      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -15178,7 +15178,7 @@ snapshots:
       tinyexec: 1.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.1.0
-      vite: 7.3.7(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@25.3.0)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.51.4)(tsx@4.21.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.1

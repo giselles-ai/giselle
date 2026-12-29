@@ -11806,7 +11806,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="vite"></a>
-### vite v7.3.7
+### vite v7.3.8
 #### 
 
 ##### Paths
