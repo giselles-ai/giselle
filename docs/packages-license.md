@@ -5840,7 +5840,7 @@ CC-BY-4.0 permitted
 
 
 <a name="domutils"></a>
-### domutils v3.2.2
+### domutils v4.1.2
 #### 
 
 ##### Paths
