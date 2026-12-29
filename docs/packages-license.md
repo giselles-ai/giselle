@@ -10273,7 +10273,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="semver"></a>
-### semver v7.8.5
+### semver v7.8.6
 #### 
 
 ##### Paths
