@@ -2,8 +2,8 @@
 
 
 ## Summary
-* 846 MIT
-* 166 Apache 2.0
+* 833 MIT
+* 165 Apache 2.0
 * 39 ISC
 * 15 Simplified BSD
 * 13 New BSD
@@ -1524,7 +1524,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/api-logs"></a>
-### @opentelemetry/api-logs v0.218.0
+### @opentelemetry/api-logs v0.219.0
 #### 
 
 ##### Paths
@@ -1535,7 +1535,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/context-async-hooks"></a>
-### @opentelemetry/context-async-hooks v2.7.1
+### @opentelemetry/context-async-hooks v2.8.0
 #### 
 
 ##### Paths
@@ -1557,7 +1557,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/exporter-logs-otlp-http"></a>
-### @opentelemetry/exporter-logs-otlp-http v0.218.0
+### @opentelemetry/exporter-logs-otlp-http v0.219.0
 #### 
 
 ##### Paths
@@ -1568,7 +1568,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/exporter-metrics-otlp-http"></a>
-### @opentelemetry/exporter-metrics-otlp-http v0.218.0
+### @opentelemetry/exporter-metrics-otlp-http v0.219.0
 #### 
 
 ##### Paths
@@ -1579,7 +1579,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/exporter-trace-otlp-http"></a>
-### @opentelemetry/exporter-trace-otlp-http v0.218.0
+### @opentelemetry/exporter-trace-otlp-http v0.219.0
 #### 
 
 ##### Paths
@@ -1601,7 +1601,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/instrumentation"></a>
-### @opentelemetry/instrumentation v0.218.0
+### @opentelemetry/instrumentation v0.219.0
 #### 
 
 ##### Paths
@@ -1612,7 +1612,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/otlp-exporter-base"></a>
-### @opentelemetry/otlp-exporter-base v0.218.0
+### @opentelemetry/otlp-exporter-base v0.219.0
 #### 
 
 ##### Paths
@@ -1623,7 +1623,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/otlp-transformer"></a>
-### @opentelemetry/otlp-transformer v0.218.0
+### @opentelemetry/otlp-transformer v0.219.0
 #### 
 
 ##### Paths
@@ -1634,7 +1634,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/resources"></a>
-### @opentelemetry/resources v2.7.1
+### @opentelemetry/resources v2.8.0
 #### 
 
 ##### Paths
@@ -1645,7 +1645,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/sdk-logs"></a>
-### @opentelemetry/sdk-logs v0.218.0
+### @opentelemetry/sdk-logs v0.219.0
 #### 
 
 ##### Paths
@@ -1656,7 +1656,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/sdk-metrics"></a>
-### @opentelemetry/sdk-metrics v2.7.1
+### @opentelemetry/sdk-metrics v2.8.0
 #### 
 
 ##### Paths
@@ -1667,7 +1667,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/sdk-trace-base"></a>
-### @opentelemetry/sdk-trace-base v2.7.1
+### @opentelemetry/sdk-trace-base v2.8.0
 #### 
 
 ##### Paths
@@ -1678,7 +1678,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@opentelemetry/sdk-trace-node"></a>
-### @opentelemetry/sdk-trace-node v2.7.1
+### @opentelemetry/sdk-trace-node v2.8.0
 #### 
 
 ##### Paths
@@ -2679,7 +2679,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@s2-dev/streamstore"></a>
-### @s2-dev/streamstore v0.22.10
+### @s2-dev/streamstore v0.25.0
 #### 
 
 ##### Paths
@@ -3878,7 +3878,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@trigger.dev/core"></a>
-### @trigger.dev/core v4.5.6
+### @trigger.dev/core v4.6.4
 #### 
 
 ##### Paths
@@ -3889,7 +3889,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@trigger.dev/sdk"></a>
-### @trigger.dev/sdk v4.5.6
+### @trigger.dev/sdk v4.6.4
 #### 
 
 ##### Paths
@@ -5476,17 +5476,6 @@ CC-BY-4.0 permitted
 
 
 
-<a name="cronstrue"></a>
-### cronstrue v2.59.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="cross-spawn"></a>
 ### cross-spawn v7.1.2
 #### 
@@ -6246,28 +6235,6 @@ CC-BY-4.0 permitted
 
 
 
-<a name="evt"></a>
-### evt v2.5.9
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="execa"></a>
-### execa v8.0.1
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="expect-type"></a>
 ### expect-type v1.3.0
 #### 
@@ -6666,17 +6633,6 @@ CC-BY-4.0 permitted
 
 <a name="get-proto"></a>
 ### get-proto v1.0.1
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="get-stream"></a>
-### get-stream v8.0.1
 #### 
 
 ##### Paths
@@ -7178,17 +7134,6 @@ BlueOak-1.0.0 permitted
 * /home/runner/work/giselle/giselle
 
 <a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="human-signals"></a>
-### human-signals v5.0.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://www.apache.org/licenses/LICENSE-2.0.txt">Apache 2.0</a> permitted
 
 
 
@@ -8578,30 +8523,8 @@ BlueOak-1.0.0 permitted
 
 
 
-<a name="mimic-fn"></a>
-### mimic-fn v4.0.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="mimic-function"></a>
 ### mimic-function v5.0.1
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="minimal-polyfills"></a>
-### minimal-polyfills v2.2.3
 #### 
 
 ##### Paths
@@ -8853,17 +8776,6 @@ MIT-0 permitted
 
 
 
-<a name="npm-run-path"></a>
-### npm-run-path v5.3.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="nth-check"></a>
 ### nth-check v3.0.1
 #### 
@@ -8986,7 +8898,7 @@ MIT-0 permitted
 
 
 <a name="onetime"></a>
-### onetime v6.0.0
+### onetime v7.0.0
 #### 
 
 ##### Paths
@@ -10250,17 +10162,6 @@ BlueOak-1.0.0 permitted
 
 
 
-<a name="run-exclusive"></a>
-### run-exclusive v2.2.19
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="run-parallel"></a>
 ### run-parallel v1.2.0
 #### 
@@ -10558,17 +10459,6 @@ BlueOak-1.0.0 permitted
 
 
 
-<a name="slug"></a>
-### slug v6.1.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="smol-toml"></a>
 ### smol-toml v1.9.1
 #### 
@@ -10581,7 +10471,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="socket.io"></a>
-### socket.io v4.7.4
+### socket.io v4.8.1
 #### 
 
 ##### Paths
@@ -10802,17 +10692,6 @@ BlueOak-1.0.0 permitted
 
 <a name="strip-bom"></a>
 ### strip-bom v3.0.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="strip-final-newline"></a>
-### strip-final-newline v3.0.0
 #### 
 
 ##### Paths
@@ -11339,17 +11218,6 @@ BlueOak-1.0.0 permitted
 
 
 
-<a name="tsafe"></a>
-### tsafe v1.8.10
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
 <a name="tsconfck"></a>
 ### tsconfck v3.1.4
 #### 
@@ -11484,17 +11352,6 @@ BlueOak-1.0.0 permitted
 
 <a name="uint8array-extras"></a>
 ### uint8array-extras v1.5.0
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="ulid"></a>
-### ulid v2.4.0
 #### 
 
 ##### Paths
@@ -12136,18 +11993,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="zod"></a>
-### zod v3.25.76
-#### 
-
-##### Paths
-* /home/runner/work/giselle/giselle
-
-<a href="http://opensource.org/licenses/mit-license">MIT</a> permitted
-
-
-
-<a name="zod-error"></a>
-### zod-error v1.5.0
+### zod v4.6.7
 #### 
 
 ##### Paths
@@ -12169,7 +12015,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="zod-validation-error"></a>
-### zod-validation-error v1.5.0
+### zod-validation-error v5.0.1
 #### 
 
 ##### Paths
