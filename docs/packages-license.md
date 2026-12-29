@@ -6951,7 +6951,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="hast-util-raw"></a>
-### hast-util-raw v9.1.0
+### hast-util-raw v9.2.2
 #### 
 
 ##### Paths
