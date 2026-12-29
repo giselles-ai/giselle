@@ -7017,7 +7017,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="hono"></a>
-### hono v4.13.17
+### hono v4.13.28
 #### 
 
 ##### Paths
