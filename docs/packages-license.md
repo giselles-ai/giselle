@@ -9096,7 +9096,7 @@ MIT-0 permitted
 
 
 <a name="parse5"></a>
-### parse5 v7.3.0
+### parse5 v8.1.1
 #### 
 
 ##### Paths
