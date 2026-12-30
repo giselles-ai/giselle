@@ -1,4 +1,4 @@
-import { fetch } from "undici";
+import { fetch, type Response } from "undici";
 import { z } from "zod";
 import { createSsrfSafeAgent, validateUrl } from "./validate-url";
 

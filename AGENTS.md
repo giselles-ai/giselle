@@ -62,7 +62,7 @@ Giselle uses a **Turborepo monorepo** with pnpm workspaces, organized into four 
 
 | Layer | Technology |
 |-------|------------|
-| Runtime | Node.js 22+ |
+| Runtime | Node.js 26.15.1+ |
 | Package Manager | pnpm 10+ |
 | Build System | Turborepo |
 | Web Framework | Next.js 16 (App Router) |
