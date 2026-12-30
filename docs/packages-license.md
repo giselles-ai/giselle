@@ -1084,7 +1084,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@isaacs/nonrecursive-glob-match"></a>
-### @isaacs/nonrecursive-glob-match v1.1.0
+### @isaacs/nonrecursive-glob-match v1.1.14
 #### 
 
 ##### Paths
@@ -4993,7 +4993,7 @@ Python-2.0 manually approved
 
 
 <a name="brace-expansion"></a>
-### brace-expansion v5.0.12
+### brace-expansion v5.1.6
 #### 
 
 ##### Paths
@@ -8535,7 +8535,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="minimatch"></a>
-### minimatch v11.0.10
+### minimatch v11.0.30
 #### 
 
 ##### Paths
