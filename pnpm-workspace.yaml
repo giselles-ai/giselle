@@ -35,7 +35,7 @@ catalog:
   "@tiptap/suggestion": 3.33.1
   "@trigger.dev/sdk": 4.6.4
   "@types/fast-levenshtein": 0.0.4
-  "@types/node": 24.10.4
+  "@types/node": 26.6.12
   "@types/pg": 8.16.0
   "@types/pngjs": 6.0.5
   "@types/react": 19.2.7

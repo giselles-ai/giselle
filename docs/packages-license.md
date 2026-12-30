@@ -4131,7 +4131,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="@types/node"></a>
-### @types/node v24.10.4
+### @types/node v25.3.0
 #### 
 
 ##### Paths
@@ -11384,7 +11384,7 @@ BlueOak-1.0.0 permitted
 
 
 <a name="undici-types"></a>
-### undici-types v7.16.0
+### undici-types v7.18.2
 #### 
 
 ##### Paths
