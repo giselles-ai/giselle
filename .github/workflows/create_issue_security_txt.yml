@@ -20,7 +20,7 @@ jobs:
       this_month: ${{ steps.get_this_month.outputs.this_month }}
   create_issue:
     needs: get_date
-    uses: route06/actions/.github/workflows/create_gh_issue.yml@29ce768ee09f6e3d1313bdcb4e6cd3d2099b4f76 # v2
+    uses: route06/actions/.github/workflows/create_gh_issue.yml@92dcf0e9f701038dde3521bfd8c14e991ead8432 # v2
     permissions:
       contents: read
       issues: write
